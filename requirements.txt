@@ -1,0 +1,14 @@
+# Basic things to do first 
+langchain 
+langchain-core 
+langchain-openai
+python-dotenv
+langchain-mistralai
+langchain-groq
+langchain-google-genai
+langchain-huggingface
+langchain-community
+
+
+streamlit
+tavily-python
